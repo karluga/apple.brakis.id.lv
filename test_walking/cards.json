@@ -1,0 +1,74 @@
+{
+  "b_kingcard": {
+    "id": "b_kingcard",
+    "name": "Black King",
+    "image": "apple_animation/cards/chess_cards/b_kingcard.png",
+    "effect": "red arrow up left : sad face OR red arrow up : sad face OR red arrow up right : sad face OR red arrow left and right. screaming sign : green man. brown boot : Gray death tombstone (C) = Purple death tombstone (P)"
+  },
+  "b_queencard": {
+    "id": "b_queencard",
+    "name": "Black Queen",
+    "image": "apple_animation/cards/chess_cards/b_queencard.png",
+    "effect": "red arrow up left : sad face OR red arrow up : sad face OR red arrow up right : sad face OR purple arrow left and right."
+  },
+  "b_rookcard": {
+    "id": "b_rookcard",
+    "name": "Black Rook",
+    "image": "apple_animation/cards/chess_cards/b_rookcard.png",
+    "effect": "red arrow up : sad face OR purple arrow left : sad face OR purple arrow right : sad face"
+  },
+  "b_knightcard": {
+    "id": "b_knightcard",
+    "name": "Black Knight",
+    "image": "apple_animation/cards/chess_cards/b_knightcard.png",
+    "effect": "red arrow left left up : sad face OR red arrow right right up : sad face"
+  },
+  "b_pawncard": {
+    "id": "b_pawncard",
+    "name": "Black Pawn",
+    "image": "apple_animation/cards/chess_cards/b_pawncard.png",
+    "effect": "orange arrow up : sad face OR [if purple eye up left : red arrow up left : sad face] OR [if purple eye up right : red arrow up right : sad face]"
+  },
+  "b_bishopcard": {
+    "id": "b_bishopcard",
+    "name": "Black Bishop",
+    "image": "apple_animation/cards/chess_cards/b_bishopcard.png",
+    "effect": "red arrow up left : sad face OR red arrow up right : sad face"
+  },
+  "w_kingcard": {
+    "id": "w_kingcard",
+    "name": "White King",
+    "image": "apple_animation/cards/chess_cards/w_kingcard.png",
+    "effect": "red arrow up left : sad face OR red arrow up : sad face OR red arrow up right : sad face OR red arrow left and right. screaming sign : green man. brown boot : Gray death tombstone (C) = Purple death tombstone (P)"
+  },
+  "w_queencard": {
+    "id": "w_queencard",
+    "name": "White Queen",
+    "image": "apple_animation/cards/chess_cards/w_queencard.png",
+    "effect": "red arrow up left : sad face OR red arrow up : sad face OR red arrow up right : sad face OR purple arrow left and right."
+  },
+  "w_rookcard": {
+    "id": "w_rookcard",
+    "name": "White Rook",
+    "image": "apple_animation/cards/chess_cards/w_rookcard.png",
+    "effect": "red arrow up : sad face OR purple arrow left : sad face OR purple arrow right : sad face"
+  },
+  "w_knightcard": {
+    "id": "w_knightcard",
+    "name": "White Knight",
+    "image": "apple_animation/cards/chess_cards/w_knightcard.png",
+    "effect": "red arrow left left up : sad face OR red arrow right right up : sad face"
+  },
+  "w_pawncard": {
+    "id": "w_pawncard",
+    "name": "White Pawn",
+    "image": "apple_animation/cards/chess_cards/w_pawncard.png",
+    "effect": "orange arrow up : sad face OR [if purple eye up left : red arrow up left : sad face] OR [if purple eye up right : red arrow up right : sad face]"
+  },
+  "w_bishopcard": {
+    "id": "w_bishopcard",
+    "name": "White Bishop",
+    "image": "apple_animation/cards/chess_cards/w_bishopcard.png",
+    "effect": "red arrow up left : sad face OR red arrow up right : sad face"
+  }
+}

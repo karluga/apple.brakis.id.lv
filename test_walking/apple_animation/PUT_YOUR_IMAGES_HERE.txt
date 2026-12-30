@@ -1,0 +1,8 @@
+Place these five image files in this folder:
+- stand1.png
+- stand2.png
+- stand3.png
+- walk1.png
+- walk2.png
+
+The game preloads all five images before starting.

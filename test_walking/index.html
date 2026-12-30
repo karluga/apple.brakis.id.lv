@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walking Game</title>
+    <link rel="stylesheet" href="css/style.css?v=54">
+</head>
+
+<body>
+
+    <div id="game-container">
+        <!-- Top bar showing connected players as apples -->
+        <div id="players-bar"></div>
+
+        <div id="world">
+            <div id="background"></div>
+            <div id="obstacles-layer"></div>
+            <div id="door-layer"></div>
+            <div id="remote-chairs-layer"></div>
+            <div id="chair"></div>
+            <div id="remote-players-layer"></div>
+            <div id="player"></div>
+
+            <!-- Leave Game Button (shows when fullscreen table game is active) -->
+            <button id="leave-game-btn" class="hidden">Leave Game</button>
+
+            <div id="teleport-ui" class="hidden">
+                <div id="teleport-text">Teleporting in 1.0s</div>
+                <div id="teleport-bar">
+                    <div id="teleport-progress"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js?v=54"></script>
+</body>
+
+</html>

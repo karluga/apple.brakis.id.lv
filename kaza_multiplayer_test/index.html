@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dots</title>
+<style>
+  body { font-family: sans-serif; text-align: center; }
+  canvas { border: 2px solid #333; background: #fff; width: 90vmin; height: 90vmin; touch-action: none; }
+</style>
+<p id="status">Connecting...</p>
+<canvas id="c" width="500" height="500"></canvas>
+<script>
+const status = document.getElementById('status');
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const color = hue => `hsl(${hue}, 80%, 45%)`;
+
+const ws = new WebSocket((location.protocol === 'https:' ? 'wss://' : 'ws://') +
+  location.host + location.pathname.replace(/[^/]*$/, '') + 'ws');
+
+ws.onmessage = e => {
+  const msg = JSON.parse(e.data);
+  if ('you' in msg) {
+    status.textContent = 'Drag on the box to move your dot (this color)';
+    status.style.color = color(msg.you);
+  }
+  if (msg.dots) {
+    ctx.clearRect(0, 0, 500, 500);
+    for (const [x, y, hue] of Object.values(msg.dots)) {
+      ctx.fillStyle = color(hue);
+      ctx.beginPath();
+      ctx.arc(x, y, 12, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+};
+ws.onclose = () => status.textContent = 'Disconnected. Reload to retry.';
+
+function move(e) {
+  if (ws.readyState !== 1 || !e.buttons) return;
+  const r = canvas.getBoundingClientRect();
+  ws.send(JSON.stringify([(e.clientX - r.left) * 500 / r.width,
+                          (e.clientY - r.top) * 500 / r.height]));
+}
+canvas.onpointerdown = canvas.onpointermove = move;
+</script>
